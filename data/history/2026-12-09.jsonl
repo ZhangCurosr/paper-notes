@@ -1,1 +1,2 @@
 {"ts": 1796783293, "hour": "12-09 02", "submits": 0, "pages": 0, "ok": 0, "err": 1400, "tasks_done": 0, "err_dist": {}, "files_left": 5000, "latency": {"p50": null, "p90": null, "p99": null}}
+{"ts": 1796833357, "hour": "12-09 16", "submits": 0, "pages": 0, "ok": 0, "err": 124, "tasks_done": 0, "err_dist": {}, "files_left": 5000, "latency": {"p50": null, "p90": null, "p99": null}}
