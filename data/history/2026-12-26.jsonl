@@ -1,2 +1,3 @@
 {"ts": 1798253594, "hour": "12-26 02", "submits": 0, "pages": 0, "ok": 0, "err": 76, "tasks_done": 0, "err_dist": {}, "files_left": 5000, "latency": {"p50": null, "p90": null, "p99": null}}
 {"ts": 1798278171, "hour": "12-26 09", "submits": 0, "pages": 0, "ok": 0, "err": 69, "tasks_done": 0, "err_dist": {}, "files_left": 5000, "latency": {"p50": null, "p90": null, "p99": null}}
+{"ts": 1798301636, "hour": "12-26 16", "submits": 0, "pages": 0, "ok": 0, "err": 69, "tasks_done": 0, "err_dist": {}, "files_left": 5000, "latency": {"p50": null, "p90": null, "p99": null}}
