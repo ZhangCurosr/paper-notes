@@ -1,3 +1,4 @@
 {"ts": 1798678736, "hour": "12-31 00", "submits": 0, "pages": 0, "ok": 0, "err": 67, "tasks_done": 0, "err_dist": {}, "files_left": 5000, "latency": {"p50": null, "p90": null, "p99": null}}
 {"ts": 1798703546, "hour": "12-31 07", "submits": 0, "pages": 0, "ok": 0, "err": 72, "tasks_done": 0, "err_dist": {}, "files_left": 5000, "latency": {"p50": null, "p90": null, "p99": null}}
 {"ts": 1798733797, "hour": "12-31 16", "submits": 0, "pages": 0, "ok": 0, "err": 67, "tasks_done": 0, "err_dist": {}, "files_left": 5000, "latency": {"p50": null, "p90": null, "p99": null}}
+{"ts": 1798756574, "hour": "12-31 22", "submits": 0, "pages": 0, "ok": 0, "err": 1400, "tasks_done": 0, "err_dist": {}, "files_left": 5000, "latency": {"p50": null, "p90": null, "p99": null}}
